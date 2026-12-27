@@ -25,7 +25,7 @@ REM ================= ABOUT THE PROGRAM =================
 REM This program is Re-created (from '5:35 PM 2/17/2017') by Kvc at '02-12-2023 -  19:51'
 REM This program this function prints a Button like interface on cmd 
 REM For More Visit: www.batch-man.com
-REM From TheBATeam ---to--- Now, Batch-Man
+REM From TheBATeam (Now Batch-Man) ---to--- Now, Batch-Man
 
 :: If you like my work, feel free to motivate me through your comments @ www.batch-man.com. 
 REM ================================================================================
